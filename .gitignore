@@ -1,0 +1,26 @@
+# CLion 生成的构建目录
+cmake-build-debug/
+cmake-build-release/
+cmake-build-*/
+
+# 编译产物
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.obj
+*.o
+
+# 模型文件 (通常较大，建议用 Git LFS 或单独下载)
+models/*.onnx
+models/*.pt
+models/*.bin
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 配置 (可选，通常建议保留 .idea 以便团队同步配置，但个人项目可忽略)
+# .idea/
